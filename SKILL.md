@@ -3,7 +3,7 @@ name: bistu-szxg-skill
 description: 查询北京信息科技大学（北信科、BISTU）移动学工第二课堂和个人综测成绩。用于找可报名活动、查个人参与记录和二课积分、计算学年达标情况及距离综测二课满分的差距、查学分认定选项，或打开移动学工入口。
 ---
 
-# 北信科第二课堂
+# 北信科数智学工 Skill
 
 在本文件所在目录运行 `python second_classroom.py <命令>`。需要 Python 3、`requests`、`gmssl` 和本机 `bistu-wise-skill/scripts/jwxt.py` 的 SSO 加密函数。依赖缺失时运行 `python -m pip install requests gmssl`，并检查教务 Skill 是否已经安装。
 
